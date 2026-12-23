@@ -1,0 +1,10 @@
+name: ara3934
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Beginner Investing Guide — interactive guide to investing for beginners with worked examples, common traps and frequently asked questions (ARA 3934, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3934:
+    main: src/main.cr
