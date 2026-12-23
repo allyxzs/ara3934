@@ -1,0 +1,33 @@
+{
+ "n": 3934,
+ "name": "Beginner Investing Guide",
+ "function": "interactive guide to investing for beginners with worked examples, common traps and frequently asked questions",
+ "palette": "#a78bfa",
+ "layout": "bench",
+ "port": 39340,
+ "defaults": [
+  1000.0,
+  0.83,
+  12.0,
+  10.0
+ ],
+ "result": [
+  1104.27,
+  104.27,
+  120.0,
+  1099.6
+ ],
+ "inputs": [
+  "Worked example amount",
+  "Monthly rate in the example (%)",
+  "Months in the example",
+  "Monthly fee in the example"
+ ],
+ "outputs": [
+  "Example final amount (compound)",
+  "Interest part of the example",
+  "Fees over the example",
+  "Simple-interest comparison"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"44\" cy=\"46\" r=\"26\" fill=\"#a78bfa\"/><circle cx=\"80\" cy=\"58\" r=\"20\" fill=\"#a78bfa\" opacity=\".65\"/><path d=\"M44 68 V106 M80 74 V106 M14 106 H106\" stroke=\"#a78bfa\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
